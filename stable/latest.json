@@ -1,15 +1,15 @@
 {
-  "version": "0.7.1",
-  "pub_date": "2026-11-26T23:28:25.817Z",
+  "version": "0.7.2",
+  "pub_date": "2026-12-10T23:34:12.694Z",
   "notes": "",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTC9IWkVvQjRaS3U3cWx6eTVmZkhqWjh0M3JVbzFBWmt1YTVDUFZUQlFXd3NXK3oxaXV0dUN4Tm5EakpoSnc5YkFCQ29KaERkVlJkaUVOdm9KWmg3ZjZ0SE9iMWg3Q3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzM1NDcxCWZpbGU6UXVlcml1bV8wLjcuMV9hbWQ2NC5BcHBJbWFnZQpHTS9FUzRxZ3U3NXQ1NzVKTi9hSjRwYldCUnZXODAyRHhQYTNBYmVXMUs2UjRqT0JEVDYzMDlDMmkzelZjdE1LSDMvSXZyS1JWQW5sM2o3U0hMS1VEdz09Cg==",
-      "url": "https://github.com/querium-dev/releases/releases/download/v0.7.1/Querium_0.7.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTC9IWkVvQjRaS2tzOEM3NXVXNUdTWE5vNVBKYWloTE5rd1poRmdKUDc3bytxVERUaGVNZHhjaE1Yc3ZSSG8yY0thSWlraFVXUjZyVElsdE9JVk5sZ0JhTHlQVkMwamcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ1MTQ4CWZpbGU6UXVlcml1bV8wLjcuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuNy4yClhFcUNVbHk1Z2pEZkcvQzF5ZUdXeStjcFRGWVBhOUwxb3BjbDFqTHd2UlJTdnd6SVdzdEZheG8wNXRqUGcxZ3E4Ylg0UEF5TlBVQVVyeHVCaS9DcUFRPT0K",
+      "url": "https://github.com/querium-dev/releases/releases/download/v0.7.2/Querium_0.7.2_amd64.AppImage"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTC9IWkVvQjRaS3Y4ZnBTemxrWHRBQitxeEVBUUxhZW9McnltSEZvMlRPdzRjc1JWL2hROU1KdmpQZDRBOVh6TXZFYWhRZStDTzVQN1ZRQU54R1RyT1A1amRMVGU2U3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzM1NjYzCWZpbGU6UXVlcml1bV8wLjcuMV94NjQtc2V0dXAuZXhlClJBOWFVS1F6QzdwVDhPTWJ1Q3YvUDgybHVSZjJrSmhnY3JNOFBIQVl1VVp3Y0tsUE5XZU84OGNMRERQaXVSZC9jQkFOMkZ5YlNiemN5UG00cFB6YkF3PT0K",
-      "url": "https://github.com/querium-dev/releases/releases/download/v0.7.1/Querium_0.7.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTC9IWkVvQjRaS2lMMkM5OWN1MWdrTnA3RWJaS3dHcEw2WjNsdE1zT1pHQWJoTTZvUmhkUVIxYjdtZm1VZlNNM3h3RmsrNmdBME9Da3U0VHIzendEU1piQithaWNWcmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ1NjA5CWZpbGU6UXVlcml1bV8wLjcuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjIKS1U0Nng2Sm5XeDM3TGQvTHV5YzZIdnF3eW8yS3N4SHU4aHIxNU5SYzdGSUMxNzVBcDVGOW5aN3Q0T2VsWHA0dDJiZzVGbm1xUFl1eENSeU9aaGNiQ0E9PQo=",
+      "url": "https://github.com/querium-dev/releases/releases/download/v0.7.2/Querium_0.7.2_x64-setup.exe"
     }
   }
 }
